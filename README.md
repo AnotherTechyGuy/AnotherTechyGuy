@@ -3,7 +3,7 @@
 * 🧑🏻‍🤝‍🧑🏼 You may not know it, but I am [SomeTechyGuy](https://github.com/SomeTechyGuy)'s relative. I collab with him often.
 * 😄 Pronouns: He, him, his
 * ⚡ Fun fact: I reset my Roborock S5 Max... Hopefully [my relative](https://github.com/SomeTechyGuy) can help me install [Valetudo](https://github.com/Hypfer/Valetudo) on it again...
-* ## 📫 Mailbox website coming soon!
+* <strong>• 📫 Mailbox website coming soon!</strong>
 <!--
 **AnotherTechyGuy/AnotherTechyGuy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
