@@ -4,8 +4,7 @@
 * 😄 Pronouns: He, him, his
 * ⚡ Fun fact I: I have [Valetudo](https://github.com/Hypfer/Valetudo) on my Roborock S5 Max, but I don't really use it that much.
 * ⚡ Fun fact II: I heard about the [EchoMuse](https://github.com/wilbowes/EchoMuse) CFW in a YouTube video where a guy was modding 7 Echo Dot Gen 2's and set the wake word to "Jarvis".
-* <strong>📫 Mailbox website coming soon!</strong>
-(hopefully)
+* <strong>📫 Mailbox website coming soon!</strong> (hopefully)
 <!--
 **AnotherTechyGuy/AnotherTechyGuy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
